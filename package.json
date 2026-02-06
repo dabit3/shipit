@@ -1,0 +1,31 @@
+{
+  "name": "shipit-check",
+  "version": "1.0.0",
+  "description": "Production-readiness validator - catch deployment mistakes before you ship",
+  "main": "src/index.js",
+  "bin": {
+    "shipit": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "shipit": "node src/cli.js"
+  },
+  "keywords": [
+    "deployment",
+    "production",
+    "security",
+    "validation",
+    "devops",
+    "ci",
+    "pre-deploy"
+  ],
+  "author": "dabit3",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/"
+  ]
+}
